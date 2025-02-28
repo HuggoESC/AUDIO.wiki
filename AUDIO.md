@@ -10,7 +10,31 @@ Listed below are the names of the files in the folder linked above with the name
 
 **Music:**
 
+- Die
+- Game Over
+- Game Pause
 
 **Sound Efects:**
+
+- 1 UP
+- Beep
+- Big Jump 
+- Bowser Die
+- Break
+- Bump
+- Coin 
+- Enemy Fire
+- Fire Ball
+- Flag Pole
+- Item
+- Jump
+- Kick
+- Power Up
+- Skid
+- Squish
+- Thwomp
+- Warp
+- Vine 
+
 
 
